@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,500;0,7..72,600;1,7..72,400&display=swap');
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../views/**/*.blade.php';
+@source '../js/**/*.js';
+
+:root {
+  --bg-primary: #0b0f19;
+  --bg-secondary: #111827;
+  --bg-card: rgba(17, 24, 39, 0.75);
+  --text-main: #f3f4f6;
+  --text-muted: #9ca3af;
+  --accent-cyan: #06b6d4;
+  --accent-purple: #8b5cf6;
+  --accent-amber: #f59e0b;
+  --border-color: rgba(255, 255, 255, 0.08);
+}
+
+/* Reader Themes */
+[data-reader-theme="light"] {
+  --reader-bg: #fdfdfd;
+  --reader-text: #1f2937;
+  --reader-border: #e5e7eb;
+  --reader-muted: #6b7280;
+}
+
+[data-reader-theme="sepia"] {
+  --reader-bg: #fbf0d9;
+  --reader-text: #45321f;
+  --reader-border: #ebd9b8;
+  --reader-muted: #796043;
+}
+
+[data-reader-theme="dark"] {
+  --reader-bg: #0f141c;
+  --reader-text: #e2e8f0;
+  --reader-border: #1e293b;
+  --reader-muted: #94a3b8;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  background-color: var(--bg-primary);
+  color: var(--text-main);
+  overflow-x: hidden;
+}
+
+.font-reader-serif {
+  font-family: 'Literata', 'Lora', Georgia, serif;
+}
+
+.font-reader-sans {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+/* Glassmorphism Classes */
+.glass-panel {
+  background: rgba(17, 24, 39, 0.7);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-nav {
+  background: rgba(11, 15, 25, 0.85);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.2);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+/* Audio Player Range Slider styling */
+input[type="range"] {
+  accent-color: #06b6d4;
+}
+
+/* Turbo animations */
+.turbo-progress-bar {
+  background-color: #06b6d4;
+  height: 2.5px;
+}
