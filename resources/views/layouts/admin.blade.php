@@ -34,12 +34,12 @@
 
             <div class="pt-3 pb-1 px-3 text-[10px] font-bold uppercase tracking-wider text-gray-500">Quản Lý Nội Dung</div>
 
-            <a href="{{ route('admin.stories.index') }}" class="flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-xs font-semibold transition-all {{ request()->routeIs('admin.stories.*') ? 'bg-cyan-500/10 text-cyan-400 border border-cyan-500/20' : 'text-gray-400 hover:text-white hover:bg-gray-800' }}">
-                <i data-lucide="book" class="w-4 h-4"></i> Quản Lý Truyện
+            <a href="{{ route('admin.stories.index') }}" class="flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-xs font-semibold transition-all {{ request()->routeIs('admin.stories.index') || request()->routeIs('admin.stories.edit') ? 'bg-cyan-500/10 text-cyan-400 border border-cyan-500/20' : 'text-gray-400 hover:text-white hover:bg-gray-800' }}">
+                <i data-lucide="book" class="w-4 h-4"></i> Quản Lý & Đăng Audio
             </a>
 
-            <a href="{{ route('admin.stories.create') }}" class="flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-xs font-semibold transition-all text-gray-400 hover:text-white hover:bg-gray-800">
-                <i data-lucide="plus-circle" class="w-4 h-4 text-emerald-400"></i> Đăng Truyện Mới
+            <a href="{{ route('admin.stories.create') }}" class="flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-xs font-semibold transition-all {{ request()->routeIs('admin.stories.create') ? 'bg-cyan-500/10 text-cyan-400 border border-cyan-500/20' : 'text-gray-400 hover:text-white hover:bg-gray-800' }}">
+                <i data-lucide="plus-circle" class="w-4 h-4 text-emerald-400"></i> Đăng Truyện Mới (+ Audio)
             </a>
 
             <div class="pt-3 pb-1 px-3 text-[10px] font-bold uppercase tracking-wider text-gray-500">Hệ Thống & Tự Động Hóa</div>

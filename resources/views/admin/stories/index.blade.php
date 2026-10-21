@@ -78,10 +78,10 @@
                         <td class="py-3.5 px-4 font-mono">{{ number_format($story->view_count) }}</td>
                         <td class="py-3.5 px-4 text-right">
                             <div class="flex items-center justify-end gap-2">
-                                <a href="{{ route('admin.stories.chapters.create', $story->id) }}" class="p-1.5 rounded-lg bg-emerald-500/10 text-emerald-400 hover:bg-emerald-500 hover:text-white transition-colors" title="Thêm chương mới">
-                                    <i data-lucide="plus-circle" class="w-4 h-4"></i>
+                                <a href="{{ route('admin.stories.chapters.create', $story->id) }}" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-gradient-to-r from-cyan-500/15 to-indigo-500/15 border border-cyan-500/30 text-cyan-300 hover:bg-cyan-500 hover:text-black font-bold text-xs transition-all shadow-sm group" title="Tải lên Audio hoặc thêm chương mới">
+                                    <i data-lucide="cloud-upload" class="w-3.5 h-3.5 text-cyan-400 group-hover:text-black"></i> Đăng Audio
                                 </a>
-                                <a href="{{ route('admin.stories.edit', $story->id) }}" class="p-1.5 rounded-lg bg-gray-800 hover:bg-gray-700 text-gray-300 transition-colors" title="Sửa truyện">
+                                <a href="{{ route('admin.stories.edit', $story->id) }}" class="p-1.5 rounded-lg bg-gray-800 hover:bg-gray-700 text-gray-300 transition-colors" title="Sửa thông tin truyện">
                                     <i data-lucide="edit-3" class="w-4 h-4"></i>
                                 </a>
                                 <form action="{{ route('admin.stories.destroy', $story->id) }}" method="POST" onsubmit="return confirm('Bạn có chắc chắn muốn xóa bộ truyện này không?')">

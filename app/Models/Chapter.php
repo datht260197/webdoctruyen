@@ -18,13 +18,16 @@ class Chapter extends Model
         'type',
         'text_content',
         'audio_url',
+        'google_drive_file_id',
         'audio_duration',
+        'audio_size_bytes',
         'view_count',
     ];
 
     protected $casts = [
         'chapter_number' => 'float',
         'audio_duration' => 'integer',
+        'audio_size_bytes' => 'integer',
         'view_count' => 'integer',
     ];
 

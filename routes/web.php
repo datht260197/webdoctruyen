@@ -21,8 +21,9 @@ Route::get('/truyen/{storySlug}/chuong-{chapterNumber}', [ChapterController::cla
     ->middleware(\App\Http\Middleware\AntiScrapingProtection::class)
     ->name('chapters.show');
 
-// Audio Streaming & Player API
+// Audio Streaming & Proxy Controller (HTTP 206 Range Support)
 Route::get('/audio/stream/{chapter}', [AudioStreamController::class, 'stream'])->name('audio.stream');
+Route::get('/audio/proxy/{chapter}', [App\Http\Controllers\AudioProxyController::class, 'stream'])->name('audio.proxy');
 Route::get('/api/audio/info/{chapter}', [AudioStreamController::class, 'info'])->name('api.audio.info');
 Route::post('/api/audio/comments', [AudioStreamController::class, 'storeTimestampComment'])->name('api.audio.comments.store');
 Route::get('/api/audio/{chapter}/comments', [AudioStreamController::class, 'getTimestampComments'])->name('api.audio.comments.index');
@@ -66,5 +67,9 @@ Route::prefix('admin')->group(function () {
         Route::post('/telegram/test-alert', [App\Http\Controllers\Admin\TelegramAdminController::class, 'sendTestAlert'])->name('admin.telegram.test_alert');
         Route::post('/telegram/send-digest', [App\Http\Controllers\Admin\TelegramAdminController::class, 'sendDigest'])->name('admin.telegram.send_digest');
         Route::post('/telegram/set-webhook', [App\Http\Controllers\Admin\TelegramAdminController::class, 'setWebhook'])->name('admin.telegram.set_webhook');
+
+        // Quản trị Google Drive Audio Upload API
+        Route::post('/drive/upload', [App\Http\Controllers\Admin\GoogleDriveAdminController::class, 'upload'])->name('admin.drive.upload');
+        Route::get('/drive/status', [App\Http\Controllers\Admin\GoogleDriveAdminController::class, 'status'])->name('admin.drive.status');
     });
 });
