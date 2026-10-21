@@ -1,0 +1,2 @@
+# webdoctruyen
+Yêu cầu dự kiến:  Thiết kế giao diện đẹp, hiện đại, dễ sử dụng, tối ưu trên cả điện thoại và máy tính.  Có trang chủ, danh sách truyện, danh mục thể loại, tìm kiếm truyện.  Trang chi tiết truyện, danh sách chương và giao diện đọc truyện.  Có hệ thống quản trị để đăng truyện, chỉnh sửa nội dung và quản lý danh mục.  Tốc độ tải trang nhanh, tối ưu SEO và dễ nâng cấp thêm tính năng.  Nếu có thể, hỗ trợ thêm chức năng nghe truyện audio, tài khoản người dùng và đánh dấu truyện yêu thích.
